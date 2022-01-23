@@ -1,3 +1,4 @@
 Welcome to the skeleton wiki!
 
-Metrics
+[Metrics](https://github.com/tpmacc/skeleton/wiki/metrics)
+
